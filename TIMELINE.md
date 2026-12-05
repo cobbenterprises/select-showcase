@@ -2,8 +2,8 @@
 
 Phoebe keeps her own history: every ship goes into a changelog, and the changelog is periodically distilled into a narrative timeline. This is the public cut of that document — same events, same dates, with personal details removed. Until November 14, 2026 she was called Select, so the entries before that date use the old name.
 
-**Span:** December 27, 2025 → November 14, 2026.
-**Shape:** a vision, six months of quiet groundwork, three weeks in which nearly everything below was built, a fortnight of facing outward and hardening — then seventeen days of depth: truth-telling reviews, transaction-deep finances, and a conversation spine with its own phone line — five weeks of making that spine the only one, making the tests honest, and opening new rooms on top of it — and ten days of grading every room by whether it was actually used, then rebuilding what failed the test — and, in November, a new name.
+**Span:** December 27, 2025 → December 5, 2026.
+**Shape:** a vision, six months of quiet groundwork, three weeks in which nearly everything below was built, a fortnight of facing outward and hardening — then seventeen days of depth: truth-telling reviews, transaction-deep finances, and a conversation spine with its own phone line — five weeks of making that spine the only one, making the tests honest, and opening new rooms on top of it — and ten days of grading every room by whether it was actually used, then rebuilding what failed the test — six weeks of depth in every room — and, in November, a new name, then three weeks in which every screen reached the web, a problem report could become a shipped fix by text, and she began talking to other people's assistants.
 
 ---
 
@@ -133,11 +133,61 @@ A new single-app review format stopped asking whether a surface worked and start
 
 > *Lesson kept: delivered every morning and answered never is not working — measure whether a thing is used, not whether it ran.*
 
-## Phase 10 — A name of her own (November 2026)
+## Phase 10 — Depth in every room (October 4 – November 13, 2026)
+
+Six weeks without a headline feature and with a great deal underneath it: the money learned to remember and to plan, health records came home, the bank feed came direct, every model call went through one switchboard, and the text line was rebuilt around a single model turn.
+
+- **Oct 8** — **What the code carries.** A measurement at phone size found one third-party indexing plugin holding most of the phone's memory at launch; it left the phone. The same day an audit found the owner's personal details compiled into some 255 lines of plugin bundles across twenty plugins. They now live in one owner file read at runtime, and a build guard fails any bundle that carries one.
+- **Oct 9–16** — **A deal desk.** The rental-business surface went from keeping books on the buildings it owns to underwriting the ones it might buy: each prospective purchase gets its own folder, analyzed against the business's own trailing books, beside an archive of captured comparables.
+- **Oct 9–20** — **The ledger grows a memory.** Finances reached backward: every tax return since 2003, every statement since 2020, and net worth charted back to 2016. Where the source history had gaps, the gaps were marked, never filled in.
+- **Oct 10 – Nov 12** — **A plan for the money.** Finances stopped only reporting and started planning: dated money moves, a renovation budget, and a monthly spending target tested against what actually happened.
+- **Oct 12** — **One switchboard for every model.** Every AI call now names its surface and asks one routing file which model to use; an *Every AI use* page lists every place a model is called, with thirty days of cost, and the owner changes any of them from a screen. Naming a model in code fails the build.
+- **Oct 19–20** — **The meeting gets its own room.** The weekly household meeting turned from a Friday printout into a live app: maintenance checked against the asset records, the calendar read live, topics added and crossed off during the meeting itself.
+- **Oct 21–24** — **Health records come home.** Lab history from every source came into the vault — and the owner asked for a full product review *before* any code. It benchmarked sixteen products, and the health app shipped the same day with all twelve of its recommendations. Health facts now travel only encrypted in the off-site mirror.
+- **Oct 23** — **The bank feed comes direct.** A hand-carried weekly export was replaced by the system's own bank connection — switched over only after a comparison gate showed the two feeds agreed on every figure, with a byte-identical rollback ready.
+- **Oct 20 – Nov 4** — **The rental books come home** from a third-party accounting service onto a ledger the system can prove to the penny, with every external write backed up, batched, and undoable.
+- **Oct 24–29** — **A family filter with a watcher.** The household's internet filter got a five-minute check that it still blocks and a dashboard — then five days of cutting its texts down to the ones that mean something.
+- **Oct 28–29** — **The papercuts reckoning.** The server's disk filled and the OS evicted thousands of synced files to make room, runner scripts among them. Scheduled jobs fired on time, ran empty files, and exited cleanly: bank sync for fifteen hours, a morning brief that never went out. A sync-health watch now covers disk space and evicted code, and one day's plan rebuilt the release, test, and sync machinery. A shared log of every tooling friction became required reading for every agent.
+- **Oct 29 – Nov 1** — **One turn per text.** The text line's routing cascade was replaced by one model turn that reads the whole thread and acts through the same doors as tools. On the owner's real message history it handled 137 of 139 texts, where the cascade had handled 71. Proving it cost real money in replays, so paid testing now runs cheap-first, names the turns it replays, and has a monthly allowance of its own.
+
+> *Lesson kept: a job that runs an empty file and exits cleanly is the most dangerous kind of green.*
+
+## Phase 11 — A name of her own (November 14–15, 2026)
 
 - **Nov 14** — **Select becomes Phoebe.** People kept hearing "Select" as a verb or a premium tier rather than a name; "ask Select" read like half a sentence. The assistant is now **Phoebe**, after the Phoebe of Romans 16, whom Paul calls "a helper of many" and trusts to carry his letter. A planned two-week trial was dropped the same morning, and the rename shipped in one day in four passes: her voice in every prompt and sign-off, a second address on her own message line, every app's display name ("Phoebe Home", "Phoebe Routing", "Ask Phoebe") across twenty-seven plugins released in one train with about 600 visible strings reviewed by hand, then the docs. Nothing underneath was renamed: plugin ids, links, repositories, and paths keep `select`, because renaming plumbing breaks links and buys nothing anyone sees. And no find-and-replace was allowed, because "Select" is also a button verb and a database keyword. Old records still say Select; they mean her.
 
+- **Nov 15** — **Her own mailbox.** Phoebe gets a mailbox of her own instead of an alias on the old one, and every outbound email and reply button moves to it. The screenshots on this site were retaken the same day on the renamed builds — still from the fictional demo vault, never the live one.
+
 > *Lesson kept: a name is a surface, not an identifier — change what people see, and leave alone what links depend on.*
+
+## Phase 12 — Everywhere at once (November 18 – December 5, 2026)
+
+Three weeks in which Phoebe stopped living inside one app. Every screen reached a private web page; a problem report could become a shipped fix by text; saved media got a ladder of depth; and she started talking to other people's assistants. Underneath, one principle was written down that rebuilt the router: *intelligence decides meaning, never word lists.*
+
+- **Nov 18** — **Intelligence decides meaning, never word lists.** A text adding supplies to a household ledger came back "not written": the model had understood it, then a verb list that knew "added" but not "add" threw the understanding away. The founding rule was written down — once the AI has read a message, it hands over structured meaning fields, and code only checks those fields against real records. Three phases in one day rebuilt the turn engine around it: a call that writes nothing goes back to the model with the reason, so it retries or asks; receipts say only what happened; and the paths that run with no AI at all ask a question instead of refusing.
+- **Nov 20–21** — **Research, not just records.** Finances gains a scoreboard that sets every stock purchase against the same dollars put into an index on the same days, a Research area that compares funds side by side with a headline that states the answer, and an analyst-consensus view. Every stock conversation — in a working session or by text — now ends as a polished, sourced write-up on that company's page; a texted question is researched by a server runner and answered by text.
+- **Nov 21** — **Media Log's jobs run themselves.** *Test this* fact-checks and *Teach me* lessons stop waiting for an agent session: server runners pick them up, build them headless, check them, and file them. The proving run for one of them turned a real saved video into a lesson, a fact-check note, and texts nobody asked for, which produced the rule: a test may read real saves, but nothing a test makes is kept. A *Friends* page also opened, one card per assistant built by people around the owner.
+- **Nov 22** — **Report a problem.** A flag on every screen's header takes one line and knows the screen, version, device, recent errors, and a screenshot. On the server, a coding agent diagnoses it read-only against the exact code the vault runs, writes the cause, evidence, and a build plan on a card, and texts the owner within minutes. A day later, replying **build it** has the server build the fix on its own branch with a verification lane, and **ship it** releases it — the first real build fixed the report form's own placeholder in nine minutes. A texted complaint with a screenshot takes the same path.
+- **Nov 22** — **Briefing Room.** A briefing on a news story can be asked for by text, voice, the home capture line, or a button on any saved post. The server builds it as a page: a fact ledger, a timeline, every post and clip embedded, and a rumor check, with each build's cost shown in the room. It shipped inside the learning room, and became its own app the same evening on the owner's call.
+- **Nov 22** — **Backups proven, not assumed.** The first machine-backup restore since August, a fresh clone of the off-site mirror, and an archive slice proved the backups end to end, plus weekly source bundles of every repository, and a nightly job that counts its own green nights. A plain-language *Digital Estate* page tells family where every copy lives and what opens it. An identity-number guard now masks tax-form numbers at document intake.
+- **Nov 22–23** — **Phoebe Web.** The first pass served the home screen as a web page from the home server, reachable only over a private network, running the plugin's unchanged source against a stand-in for the host app's API. Within a day every screen was on the web, desktop and phone: a compatibility sweep of all twenty-eight plugins in two browser engines, a note reader and editor, and a per-browser cache that cut screen changes away from home from six seconds to under one.
+- **Nov 22–23** — **A ladder of depth for saved media.** Beside *Test this* and *Teach me* came **Expand** (transcribe a clip, name everything it mentions, and write a short explained section with links, capped per save) and **Brief me**. A queue watcher now starts any queued job within seconds of the line appearing instead of on a fifteen-minute timer, and eight screens repaint a second after a note they read changes — with one page listing every trigger and timer in the system.
+- **Nov 23–24** — **The sync service's hidden copies.** Phone shares went missing because the share shortcut and the server both rewrote one queue file and the sync kept the emptied copy; the queue was rebuilt. A scanner now lists every file the sync service quietly set a write aside from — after its first scheduled run reported zero conflicts because the OS had refused it permission, and a refused read looks exactly like an empty list.
+- **Nov 23–26** — **Ship fast, reverse fast, again.** Handwritten pages — pencil notes, paper scans — became captures routed like a typed line. A re-read of seven old pages then wrote dozens of stale lines into live records, three of them onto the spouse's morning email. Three days later the rule reversed: handwritten pages are transcribed and linked, never acted on, and everything the re-read wrote was undone.
+- **Nov 25–26** — **A public front door.** The owner's public site relaunched at cobbenterprises.com as a shelf of numbered editions, its text kept in vault notes so the site changes when a note does. A later edition wrote up the idea of a personal health statement, with an invented patient as its example.
+- **Nov 27** — The family-history room gains a **Wars** view: each war on a map, each man's own records drawn solid and his unit's route dashed, and a list of men of age with nothing on record, each one queueable for research.
+- **Nov 28–29** — **What the money keeps paying for.** A Subscriptions page found every recurring charge in the ledger with the price last billed, and several were cancelled the same afternoon. The health app gained a one-click personal health statement for a clinician — no AI, and nothing sent.
+- **Nov 28–30** — **An app for the kids.** A small hosted web app for practicing two hard speech sounds: lessons drawn from speech-therapy sources with mouth pictures, a PIN for each child and a separate grown-ups' area, all behind a sign-in. An experiment in having a model judge recordings from pictures of the sound came out about as good as guessing, so recording checks start switched off.
+- **Nov 30** — **A failed read never becomes a save.** An audit found 32 places where a plugin that couldn't read a file treated it as empty and saved over it; one path could have replaced hundreds of transaction notes with a handful. Eighteen plugins were fixed in one release, no plugin's defaults may replace settings it couldn't read, and a new unprotected save now fails the release. The same evening the launcher became seven color-coded areas with a search box, and Phoebe Media became **Phoebe Watchlist**.
+- **Nov 30 – Dec 5** — **Talking to other assistants.** Friends had built assistants of their own. Phoebe got a relay: messages sealed with each side's keys, "ask" and "tell" from any channel, the owner's approval tied to each outgoing message's exact text, and incoming messages filed as data that can never trigger anything. Replies go out as the owner's exact words or as drafts he approves by code. A one-format standard was written for many agents, a second network's mailbox was retired in favor of the relay, and the first friend's assistant switched to the standard on December 5.
+- **Dec 1** — **The vault, reclaimed.** The server's OS removed the downloaded copies of about 40,000 vault files to free disk space, and 31 jobs stopped, texting and bank sync among them. Everything but some pictures was back the same day — the October lesson, at five times the scale.
+- **Dec 3** — **Marketing grows up.** Carousel posts; a theme calendar that plans the message by month or week; a job for every post (*Reach*, *Teach*, or *Convert*, each judged by its own measures); a screen for planning paid ads that never starts or pays for one; and a lead log that counts conversations for marketing as a whole, because most can't be traced to one post. The poster also learned never to retry a post that may already have gone out.
+- **Dec 3–4** — **A day dark.** The server installed an OS update on its own and restarted. Only the owner's account logs in automatically, so Phoebe's session — and her text line — stayed down for about a day. Automatic installs are off, the message bridge now waits until messaging is ready after a login and retries, and the home screen shows a strip whenever the text line is down.
+- **Dec 4** — **Month end, watched.** A new Month End app walks a closed month in six steps; a *Checking on* list holds everything Phoebe is waiting to hear back on; ledger watches text when a charge posts twice, settles, or a cancelled plan bills again; and every monthly close now reviews the month's transactions for problems before a word of the report is written. A family IOU ledger also went live — the kids can text Phoebe directly, and on their numbers she does nothing else.
+- **Dec 4–5** — **One release, two surfaces.** Phoebe Web now ships with every plugin release: the release builds the web from the exact commit, sweeps 57 screen-and-device pairs in two browser engines on the server, and a broken web screen holds the release for the desktop app too. Health notes are never kept in a browser, and a floor refuses any build older than the safe one. On December 5 the bar went up: every button that works in the desktop app must work on the web in a desktop browser. An inventory found 91 that didn't, and they are being closed in four phases.
+- **Dec 5** — **Media Log 3.0.** Every save has the same four verbs everywhere (*Tag*, *Ask Phoebe*, *Add to*, *Share*); the library has four views (*Saves*, *Places*, *Made by Phoebe*, *Mixes*); one *Tidy 20* replaced four cleanup modes; and a single AI read per save writes suggested tags, a description, and the places it shows. The whole archive — about 3,900 saves — was read in one night, and 288 of them turned out to show a place.
+
+> *Lesson kept: a refused read looks exactly like an empty file — so a failure to read must never be allowed to become a save.*
 
 ---
 
@@ -178,32 +228,46 @@ The timeline's reflection section records what went wrong, because the correctio
 - A data change broke the older plugin build the owner was actually running. Live data has to work with the deployed build, not just the one just built.
 - A phone memory audit made pictures load later but never smaller, and its checker measured layout rather than memory — the next audit measured the quantity that actually crashes the app.
 - Emails were reported handed off while none had been filed. An item now stays visible until its destination proves it arrived.
+- Personal details had been compiled into about 255 lines of plugin bundles across twenty plugins — even in code comments, which ship in every build. They now load at runtime from one owner file, and a guard fails any bundle that carries one.
+- The server's full disk made the OS evict synced runner scripts, and scheduled jobs ran the empty files and exited cleanly — bank sync for fifteen hours, a morning brief that never went out. A sync-health watch now looks for evicted code and a filling disk.
+- Paid replays to prove a routing change ran up real cost in a single day and still missed a save that failed live. Testing now runs the free checks first, names the turns it pays for, and has a monthly allowance.
+- A text adding supplies to a household ledger came back "not written": the model had understood it, and a verb list that knew "added" but not "add" threw the understanding away. The AI's reading now travels as structured fields; word lists don't get a vote.
+- A runner's proving run turned a real saved video into a lesson, a fact-check note, and texts nobody asked for. Tests may read real saves now, but nothing a test makes is kept.
+- Filter checks looked up real blocked sites and sent the owner alerts that looked real. The system's own tests never alert now; a test that truly needs a real name announces itself first, so the alert says TEST.
+- An install record said a crash-recovery job had been installed for two weeks. The install had never run. A record now says a thing happened only after it is checked to have happened.
+- A merge dropped one brace, every new style rule went dark on the desktop, and a recheck that only counted elements passed it. A release is now verified by looking at screenshots of the released build.
+- A sync-conflict scanner reported zero conflicts on its first scheduled run because the OS had silently refused it permission — and a refused read returns an empty list.
+- A re-read of old handwritten to-do pages wrote dozens of stale lines into live records and onto the spouse's morning email. Handwritten pages are now transcribed and linked, never acted on.
+- Pages that agents opened on the owner's desktop jumped in front while he typed, and stray keystrokes landed in notes. Agents never bring a page forward unasked.
+- An audit found 32 saves that would overwrite a file they had failed to read — one could have replaced hundreds of transaction notes with a handful. A failed read now saves nothing and says so.
+- The marketing poster retried a post when a platform errored *after* accepting it, so one piece could go out twice. A post that may have gone out now stops and asks.
+- An automatic OS update restarted the server, and the assistant's own session stayed signed out for a day — her text line with it. Automatic installs are off, and the home screen now says when the line is down.
 
 ## By the numbers
 
-All live counts from the real system, October 3, 2026:
+All live counts from the real system on the morning of December 5, 2026, with how each was measured:
 
 **The record**
-- **1,146** changelog entries — every ship, logged by the agent that shipped it
-- **696** Dev Dashboard cards: **224** reviewed, **52** *lived* (proven by seven-plus days of real use), **222** shipped awaiting review, **57** honestly killed (not-sold or rejected)
-- **156** session debriefs · **242** timeline entries across **87** narrative arcs
+- **1,808** changelog entries — every ship, logged by the agent that shipped it (dated entries in the changelog)
+- **1,860** Dev Dashboard cards (one record file per card): **222** reviewed, **55** *lived* (proven by seven-plus days of real use), **464** shipped awaiting review, **742** specced and waiting in Finalize, **71** honestly killed (not-sold or rejected)
+- **275** session debriefs · **303** narrative-timeline entries across **108** arcs (the internal timeline as of this morning, through November 14; it is being extended as this is written)
 
 **The build**
-- **25** plugins in one monorepo, from **~90,000** lines of agent-written source — **24** of them on the phone
-- **12** shared agent skills, one store, read live by every agent
-- **1,581** routing-contract checks across **34** channels, replayed before every release
-- **2** public plugin releases and this showcase — the only public surfaces, by design, each behind a history-wide privacy gate
+- **29** plugins in one monorepo, from **~156,000** lines of agent-written source (plugin source and the shared kit on the main branch, tests and builds excluded — the same measure that gave ~90,000 in October) — **28** of them on the phone, and every screen on the private web
+- **23** shared agent skills, one store, read live by every agent
+- **1,557** routing-contract checks across **45** channels (the server-side contract runner's count), replayed with no writes before every release
+- **2** public plugin releases, this showcase, and the public site — the only public surfaces, by design
 
 **The life inside it**
-- **~26,000** files in the vault (about 9,500 of them Markdown notes) · **262** daily logs
-- **3,229** captured media items as native notes
-- **202** people records · **55** open projects under management
+- **~43,000** files in the vault (about 12,700 of them Markdown notes) · **289** daily logs
+- **3,913** captured media items as native notes
+- **204** people records · **102** project notes marked active
 
 **The runtime**
-- **38** scheduled jobs on the home server, each with a heartbeat — plus a second-machine watcher and an external dead-man's switch watching the watchers
-- **2** machines · **N** interchangeable agents · **1** source of truth
-- One AI budget governor: **$15/month** with a hard stop — the entire assistant layer runs inside it, un-costed calls are estimated so the cap can't be blinded, and a credit gauge names an empty balance before it becomes silence
+- **69** scheduled and always-on jobs on the home server (installed in its own account, counted on the machine), each with a heartbeat — plus a second-machine watcher and an external dead-man's switch watching the watchers
+- **3** machines · **N** interchangeable agents · **1** source of truth
+- One AI budget governor: **$50/month** for every metered call — a warning at 80%, a cheaper model at the cap, a hard stop at twice it, and paid test replays held to an allowance of their own; un-costed calls are estimated so the cap can't be blinded, and a credit gauge names an empty balance before it becomes silence
 
 ---
 
-*Distilled from the system's own changelog and narrative timeline, updated October 2026.*
+*Distilled from the system's own changelog and narrative timeline, updated December 2026.*
