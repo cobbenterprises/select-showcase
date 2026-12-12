@@ -117,7 +117,7 @@ A read-only calendar layer ingests the family's calendars into a Today/Upcoming 
 
 ## Voice
 
-Three escalating layers: the morning **Daily Brief** arrives as spoken audio (with a truncation guard that refuses to ship implausibly short files); **Ask Phoebe** turns phone dictation into filed vault notes over a key-only, command-restricted tunnel — "Hey Siri" to librarian in one LTE round trip; **Thinking Time** records longer sessions, transcribes, auto-files daily items, and gates any project edit behind approval with a full action ledger.
+Three escalating layers: the morning **Daily Brief** arrives as spoken audio (with a truncation guard that refuses to ship implausibly short files); **Ask Phoebe** turns phone dictation into filed vault notes over a private, secured connection — "Hey Siri" to librarian in one LTE round trip; **Thinking Time** records longer sessions, transcribes, auto-files daily items, and gates any project edit behind approval with a full action ledger.
 
 > 🎬 coming: Siri shortcut → note lands in the vault
 

@@ -83,7 +83,7 @@ Trust is designed in, not promised:
 
 ## The server
 
-An always-on machine at home runs the whole background layer as native scheduled jobs: media capture, mail triage, Phoebe's own iMessage line (with a daily self-ping that proves delivery, because a send counter is not a delivered message), the morning brief, the missed-message radar, the agent work lane, the nightly off-site vault mirror (moved there after it failed only on nights the laptop was closed), leased verification lanes for agents, a network watch that texts once when a mesh node drops and once when it returns — plus an hourly vision check on its own console screen, because status files only report what code thought to measure. Configured for unattended recovery: auto-restart after power loss, auto-login, remote access over a private mesh VPN with key-only, command-restricted SSH for the voice channel.
+An always-on machine at home runs the whole background layer as native scheduled jobs: media capture, mail triage, Phoebe's own iMessage line (with a daily self-ping that proves delivery, because a send counter is not a delivered message), the morning brief, the missed-message radar, the agent work lane, the nightly off-site vault mirror (moved there after it failed only on nights the laptop was closed), leased verification lanes for agents, a network watch that texts once when a mesh node drops and once when it returns — plus an hourly vision check on its own console screen, because status files only report what code thought to measure. It's set up to recover on its own after an outage, with remote access kept private.
 
 ## Mobile, by decision — not by default
 
